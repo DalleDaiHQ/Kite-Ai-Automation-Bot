@@ -25,7 +25,7 @@
   Re-runs itself every 24h with built-in countdown logic.
 
 * 🌐 **Proxy Support** *(Optional)*
-  Supports rotating proxies via `proxy.txt` or `config.json`.
+  Supports rotating proxies via `proxy.txt`.
 
 ---
 
@@ -45,7 +45,7 @@ Make sure you have:
 1. **Clone the repository**
 
 ```bash
-git clone https://github.com/DalleDai/Kite-Ai-Automation-Bot.git
+git clone https://github.com/DalleDaiHQ/Kite-Ai-Automation-Bot.git
 ```
 ```bash
 cd Kite-Ai-Automation-Bot
@@ -118,7 +118,7 @@ What it does:
 
 ## Happy Farming! 🚀🌾
 
-*Brought to you by [CryptoDai3](https://t.me/cryptodai3) X [YetiDAO](https://t.me/YetiDAO)*
+*Brought to you by [DalleDai](https://t.me/dalle_dai) X [YetiDAO](https://t.me/YetiDAO)*
 
 ---
 
