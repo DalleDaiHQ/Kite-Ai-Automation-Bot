@@ -118,7 +118,7 @@ What it does:
 
 ## Happy Farming! 🚀🌾
 
-*Brought to you by [DalleDai](https://t.me/dalle_dai) X [YetiDAO](https://t.me/YetiDAO)*
+*Brought to you by [DalleDai](https://t.me/DalleDai) X [YetiDAO](https://t.me/YetiDAO)*
 
 ---
 
